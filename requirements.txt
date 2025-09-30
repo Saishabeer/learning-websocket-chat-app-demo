@@ -1,0 +1,8 @@
+# Use a version of Django 4 that is recent and has wide support.
+Django~=4.2.0
+
+# Channels 4.x is the current stable version and works well with Django 4.2
+channels~=4.0.0
+
+# Daphne is the ASGI server recommended for Channels.
+daphne~=4.0.0
